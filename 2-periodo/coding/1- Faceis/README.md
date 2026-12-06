@@ -69,7 +69,7 @@ Simular um radar durante o dia a dia usando expressões lógicas.
 ### Funcionalidades  
 * [ ] **Faixa BRT**: Libera se o veículo for ônibus **ou** (carro **e** 3+ pessoas **e** não for horário de pico)
 * [ ] **Alerta de limite de velocidade**: Aceita se o veículo for de emergência, **ou** (velocidade <= 50 **e** distância < 50m)
-* [ ] **Aquaplanagem**: Alerta se velocidade acima do limite **e** estiver chovendo
+* [ ] **Aquaplanagem**: Alerta se velocidade > 50 **e** estiver chovendo
 * [ ] Menu para escolher qual validação testar
 * [ ] Modo de testes automáticos com vários cenários
 
